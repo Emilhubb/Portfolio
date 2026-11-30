@@ -10,7 +10,6 @@ const ExperienceContent = () => {
     period: string;
     description: string;
     responsibilities: string[];
-    skills: string[];
   }
 
   const ExperienceData: ExperienceType[] = [
@@ -27,7 +26,6 @@ const ExperienceContent = () => {
         "Delivered technical support for foreign delegates within accreditation systems.",
         "Rapidly resolved network connectivity issues and maintained local network stability.",
       ],
-      skills: ["ICT Infrastructure", "Network Stability", "Technical Support"],
     },
     {
       id: 2,
@@ -43,14 +41,6 @@ const ExperienceContent = () => {
         "Integrated JWT (Access/Refresh token) authentication mechanism.",
         "Ensured secure storage of tokens using HttpOnly Cookies and configured Axios interceptors.",
       ],
-      skills: [
-        "React.js",
-        "Next.js",
-        "DOMPurify",
-        "JWT Auth",
-        "Axios Interceptors",
-        "XSS Security",
-      ],
     },
     {
       id: 3,
@@ -65,7 +55,6 @@ const ExperienceContent = () => {
         "Configured devices and network settings for international delegates.",
         "Provided continuous, high-efficiency IT support throughout the conference.",
       ],
-      skills: ["Device Configuration", "IT Support", "Telecommunications"],
     },
     {
       id: 4,
@@ -80,14 +69,6 @@ const ExperienceContent = () => {
         "Created responsive layouts and improved user experience (UX) across control panel pages.",
         "Collaborated with the development team via Git and GitHub for version control.",
       ],
-      skills: [
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "UI/UX Design",
-        "Git",
-        "GitHub",
-      ],
     },
     {
       id: 5,
@@ -101,7 +82,6 @@ const ExperienceContent = () => {
       responsibilities: [
         "Supported the core ICT team in managing network and security operations.",
       ],
-      skills: ["Network Security", "ICT Operations", "Event Infrastructure"],
     },
     {
       id: 6,
@@ -116,13 +96,6 @@ const ExperienceContent = () => {
         "Managed spectator movement and ensured smooth pedestrian flow across high-density venue zones.",
         "Collaborated with safety and event coordination teams to maintain public order and swift emergency access.",
         "Provided direction and assistance to foreign visitors and event attendees in a fast-paced environment.",
-      ],
-      skills: [
-        "Crowd Management",
-        "Public Safety",
-        "Communication",
-        "Event Operations",
-        "Teamwork",
       ],
     },
   ];
@@ -175,19 +148,6 @@ const ExperienceContent = () => {
               </li>
             ))}
           </ul>
-
-          <div className="flex flex-wrap gap-2 mt-2 pt-2 border-t border-white/5">
-            {experience.skills.map((skill, index) => (
-              <span
-                key={index}
-                className="text-blue-700 shadow-[0_2px_1px_rgba(59,130,246,0.2)]
-                   text-xs font-medium px-2.5 py-1 rounded-md hover:bg-(--primary-color) 
-                   hover:text-white transition-all duration-200 cursor-default"
-              >
-                {skill}
-              </span>
-            ))}
-          </div>
         </div>
       ))}
     </div>

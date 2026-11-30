@@ -1,4 +1,3 @@
-// app/layout.tsx
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { Black_Ops_One} from "next/font/google";
@@ -8,6 +7,7 @@ import { BackgroundBeams } from "@/components/ui/beams";
 import Navbar from "@/components/navbar components/Navbar";
 import PortfolioCard from "@/components/about me components/PortfolioCard";
 import BackToTop from "@/components/BackToTop";
+import SnowfallComponent from "@/components/ui/snowfall";
 
 const blackOpsOne = Black_Ops_One({
   weight: "400",
@@ -92,6 +92,7 @@ export default async function RootLayout({
         <div className="absolute inset-0 -z-30 pointer-events-none will-change-transform transform-gpu backface-hidden">
           <BackgroundBeams className="pointer-events-none -z-30" />
         </div>
+        <SnowfallComponent />
         <div className="flex w-full min-h-screen md:flex-row max-sm:flex-col max-sm:px-5 sm:flex-col lg:p-4 sm:p-6 text-white animate-fade-up">
           <div className="flex flex-col justify-center md:justify-start md:flex-row items-center md:items-start gap-8">
             <PortfolioCard />
